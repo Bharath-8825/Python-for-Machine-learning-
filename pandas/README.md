@@ -1,28 +1,28 @@
-# Pandas – Day 1
+# Pandas — Day 1
 
-## Concepts Covered
+This folder contains the first Pandas practice notebook.
 
-- **Pandas introduction:** Using Pandas for data manipulation and data transformation.
-- **Series (1D):** Creating a one-dimensional Pandas Series from a Python list. A Series has row labels (index).
-- **DataFrame (2D):** Creating a two-dimensional table from a dictionary containing employee IDs, names, and salaries. A DataFrame has row and column labels.
-- **Python data structures:** Creating lists and dictionaries and checking their types with `type()`.
-- **Importing data:**
-  - `pd.read_excel()` – read an Excel file.
-  - `pd.read_csv()` – read a CSV file and a tab-separated file using `sep="\\t"`.
-  - `pd.read_table()` – read a tabular text file.
-- **Previewing rows:** `head(30)`, `head(50)`, and `tail(30)`.
-- **Inspecting a DataFrame:** `columns` to view column names and `dtypes` to view column data types.
-- **Missing-value checks:** `isna()` to identify missing values and `isna().sum()` to count them by column.
-- **Data types discussed:** integer, float, and object/string.
+## Concepts and tools used
 
-## Libraries Mentioned
+- **Pandas library** — imported using `import pandas as pd`.
+- **Series (1D data)** — creating a Series from a Python list and checking its type.
+- **DataFrame (2D data)** — creating a DataFrame from a Python dictionary.
+- **Python data structures** — working with lists and dictionaries as input data.
+- **Reading Excel files** — using `pd.read_excel()` to load spreadsheet data.
+- **Inspecting data types** — checking object and column data types with `.dtypes`.
+- **Missing-value checks** — using `.isna()` and `.isna().sum()` to identify and count null values.
+- **Column selection / indexing** — selecting columns from a DataFrame (including a column list with `.columns`).
 
-The notebook also introduces NumPy, Matplotlib, Seaborn, Plotly, scikit-learn, Keras, TensorFlow, and PyTorch as tools used in data analysis, visualization, machine learning, and deep learning.
+## Files
 
-## Notebook
+- `Day-1.ipynb` — original Pandas Day 1 notebook with notes, code examples, and outputs.
 
-[Pandas-Day1.ipynb](Pandas-Day1.ipynb)
+## Requirement
 
-## Note
+Install Pandas and an environment that can run Jupyter notebooks:
 
-The data-loading examples use file paths from the original computer. Update those paths to match the location of your own Excel, CSV, TSV, and text files before running those cells.
+```bash
+pip install pandas openpyxl jupyter
+```
+
+> Note: The notebook includes an Excel-reading example that refers to a local file path on the original computer. Update that path to the location of your own Excel file before running that cell.
