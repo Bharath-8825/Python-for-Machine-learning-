@@ -1,28 +1,34 @@
-# Pandas — Day 1
+# Pandas — Day 1 and Day 2
 
-This folder contains the first Pandas practice notebook.
+This folder contains the daily Pandas practice notebooks.
 
-## Concepts and tools used
+## Day 1 — Introduction to Pandas
+- Pandas library and its role in data analysis
+- Series (1D) and DataFrame (2D)
+- Creating a Series from a list
+- Creating a DataFrame from a dictionary
+- Reading Excel files
+- Inspecting data types and checking missing values
 
-- **Pandas library** — imported using `import pandas as pd`.
-- **Series (1D data)** — creating a Series from a Python list and checking its type.
-- **DataFrame (2D data)** — creating a DataFrame from a Python dictionary.
-- **Python data structures** — working with lists and dictionaries as input data.
-- **Reading Excel files** — using `pd.read_excel()` to load spreadsheet data.
-- **Inspecting data types** — checking object and column data types with `.dtypes`.
-- **Missing-value checks** — using `.isna()` and `.isna().sum()` to identify and count null values.
-- **Column selection / indexing** — selecting columns from a DataFrame (including a column list with `.columns`).
+## Day 2 — Data Handling and Manipulation
+- Creating and identifying Series and DataFrames
+- Importing Excel, CSV, TSV, and text files with read_excel(), read_csv(), and read_table()
+- Inspecting data with head(), tail(), columns, and dtypes
+- Detecting missing values with isna() and isna().sum()
+- Detecting duplicate rows with duplicated()
+- Cleaning values and converting data types with str.replace() and astype()
+- Removing missing rows with dropna()
+- Removing duplicate rows with drop_duplicates()
+- Selecting single and multiple columns
+- Inserting, updating, and deleting DataFrame columns
 
 ## Files
+- Day-1.ipynb — Pandas fundamentals and introductory examples
+- Day-2.ipynb — Data inspection, cleaning, selection, and manipulation practice
 
-- `Day-1.ipynb` — original Pandas Day 1 notebook with notes, code examples, and outputs.
+## Requirements
+Install the required packages and Jupyter:
 
-## Requirement
+    pip install pandas openpyxl jupyter
 
-Install Pandas and an environment that can run Jupyter notebooks:
-
-```bash
-pip install pandas openpyxl jupyter
-```
-
-> Note: The notebook includes an Excel-reading example that refers to a local file path on the original computer. Update that path to the location of your own Excel file before running that cell.
+Note: The notebooks use local example data-file paths. Update those paths to your own files before running the relevant cells. The external example datasets are not stored in this folder.
