@@ -1,6 +1,6 @@
-# Pandas — Day 1 and Day 2
+# Pandas — Day 1 to Day 4
 
-This folder contains the daily Pandas practice notebooks.
+This folder contains the daily Pandas practice notebooks and concept notes.
 
 ## Day 1 — Introduction to Pandas
 - Pandas library and its role in data analysis
@@ -22,9 +22,28 @@ This folder contains the daily Pandas practice notebooks.
 - Selecting single and multiple columns
 - Inserting, updating, and deleting DataFrame columns
 
+## Day 3 — Filtering, Unique Values, and Renaming
+- Filtering rows with comparison operators and combined AND/OR conditions
+- Selecting values with isin() and numeric ranges with between()
+- Finding unique values with unique() and counting them with nunique()
+- Counting occurrences with value_counts()
+- Inspecting unique values across columns
+- Renaming columns with rename()
+
+## Day 4 — DataFrame Slicing with iloc and loc
+- Selecting rows and columns by integer position with iloc[]
+- Selecting rows and columns by labels with loc[]
+- Using start, stop, and step slicing
+- Selecting first/last rows and columns, regular intervals, and specific positions
+- Reversing row and column order
+
 ## Files
 - Day-1.ipynb — Pandas fundamentals and introductory examples
 - Day-2.ipynb — Data inspection, cleaning, selection, and manipulation practice
+- Day-3.ipynb — Filtering, unique values, counts, and column renaming
+- Day-3-README.md — Day 3 concept notes
+- Day-4.ipynb — DataFrame slicing with iloc[] and loc[]
+- Day-4-README.md — Day 4 concept notes
 
 ## Requirements
 Install the required packages and Jupyter:
